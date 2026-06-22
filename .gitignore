@@ -1,0 +1,35 @@
+.venv/
+.idea/
+.sentry-native/
+__pycache__/
+*.pyc
+
+# Training artifacts and model weights
+checkpoints/
+tmp/
+log/
+predictions/
+
+# Large raw/generated datasets that exceed normal GitHub limits
+data/weibo/dataset.txt
+data/weibo/weibo_temporal_*.json
+
+# Local editor backups
+.$*
+*.bak
+
+# Thesis/report assets not needed in the code repo for now
+article/
+report/
+slides/
+slides (2)/
+transcripts/
+*.pdf
+*.zip
+*.m4a
+*.doc
+*.docx
+*.drawio
+*.png
+texput.log
+updates.txt
